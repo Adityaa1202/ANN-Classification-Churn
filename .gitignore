@@ -19,3 +19,6 @@ __pycache__/
 
 # Model and temporary files (optional)
 *.joblib
+
+# Logs
+logs/
